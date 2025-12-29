@@ -1,0 +1,131 @@
+{
+  "personal": {
+    "name": "Andson de Oliveira Alexandre",
+    "headline": "Full Stack Developer | Desenvolvedor PHP | Laravel | Zend | APIs | Python | SQL | Symfony | Docker",
+    "location": "Gama, Distrito Federal, Brasil",
+    "summary": "Sou um desenvolvedor de software com ampla experiência em PHP, especializado nos frameworks Laravel e Zend, aplicando os princípios SOLID para garantir código limpo, modular e escalável. Atuo na modernização de sistemas legados, migração de PHP 5 para PHP 8 e integração de APIs, garantindo alta performance e segurança. Minha experiência inclui o desenvolvimento de aplicações robustas para grandes empresas, como Serasa Experian, além de expertise em bancos de dados MySQL e SQL Server. Possuo conhecimentos em C# e Python, trabalho com testes automatizados, metodologias ágeis e práticas DevOps. Sou um profissional analítico, colaborativo e focado em inovação.",
+    "summary_resume": "Desenvolvedor de software com ampla experiência em PHP, especializado em Laravel e Zend. Atuo na modernização de sistemas legados, migração de PHP 5 para PHP 8 e integração de APIs. Experiência em bancos de dados MySQL e SQL Server, além de conhecimentos em C# e Python. Focado em código limpo, testes automatizados e práticas DevOps.",
+    "contact": {
+      "email": "andson.alex@hotmail.com",
+      "phone": "61 99511-1867",
+      "linkedin": "https://www.linkedin.com/in/andsonalexandre"
+    },
+    "languages": ["Português", "Inglês"]
+  },
+  "skills": [
+    "Desenvolvimento de Software",
+    "PHP",
+    "Laravel",
+    "Zend",
+    "React.js",
+    "PostgreSQL",
+    "MySQL",
+    "SQL Server",
+    "APIs REST",
+    "Docker",
+    "SOLID",
+    "Python",
+    "C#",
+    "Testes Automatizados",
+    "DevOps"
+  ],
+  "certifications": [
+    "Symfony Fundamentos",
+    "EFSET Quick English Check - Beginner / Elementary (CEFR A1/A2)",
+    "Java e java.lang: classe Object e String",
+    "AWS Essencial",
+    "PHP e TDD: testes com PHPUnit"
+  ],
+  "experience": [
+    {
+      "company": "Digisystem",
+      "role": "Engenheiro de Software Sênior",
+      "type": "Full Stack",
+      "startDate": "2025-05",
+      "endDate": "Present",
+      "location": "Brasília, DF",
+      "description": [
+        "Desenvolvimento Full Stack com PHP (Laravel), ReactJS e PostgreSQL",
+        "Criação e manutenção de APIs RESTful",
+        "Desenvolvimento de interfaces modernas com React",
+        "Otimização de queries SQL",
+        "Revisão de código e apoio técnico ao time",
+        "Planejamento, refinamento e estimativas técnicas"
+      ]
+    },
+    {
+      "company": "Serasa Experian",
+      "role": "Analista de Desenvolvimento de Softwares II",
+      "startDate": "2022-03",
+      "endDate": "2025-05",
+      "location": "Brasília, DF",
+      "description": [
+        "Manutenção e modernização de sistemas web",
+        "Migração de PHP 5 para PHP 8",
+        "Integração de APIs REST",
+        "Investigação e resolução de incidentes",
+        "Revisão de PRs e correções de segurança",
+        "Deploy e monitoramento em produção"
+      ]
+    },
+    {
+      "company": "BrScan Tecnologia",
+      "role": "Desenvolvedor Web",
+      "startDate": "2021-03",
+      "endDate": "2021-09",
+      "location": "Brasília, DF"
+    },
+    {
+      "company": "Agrocentro Cavalo Cowboy",
+      "role": "Desenvolvedor Web / Gerente de TI",
+      "startDate": "2013-02",
+      "endDate": "2019-12",
+      "location": "Goiânia, GO",
+      "description": [
+        "Criação e manutenção de e-commerce em WordPress e WooCommerce",
+        "Campanhas Ads e SEO",
+        "Gestão de estoque, logística e ERP",
+        "Treinamento de funcionários"
+      ]
+    },
+    {
+      "company": "Showroom das Pratas",
+      "role": "Desenvolvedor Web",
+      "startDate": "2017-06",
+      "endDate": "2018-03",
+      "location": "Goiânia, GO"
+    },
+    {
+      "company": "Fundação Alexandre de Gusmão",
+      "role": "Web Developer",
+      "startDate": "2011-06",
+      "endDate": "2013-01"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Anhanguera Educacional",
+      "degree": "Desenvolvimento Back-End",
+      "startDate": "2024-03",
+      "endDate": "2024-12"
+    },
+    {
+      "institution": "Anhanguera Educacional",
+      "degree": "Pós-graduação em Inteligência Artificial",
+      "startDate": "2024-04",
+      "endDate": "2025-02"
+    },
+    {
+      "institution": "Estácio",
+      "degree": "Sistemas para Internet",
+      "startDate": "2020",
+      "endDate": "2022"
+    },
+    {
+      "institution": "Faculdade Fortium",
+      "degree": "Sistemas de Informação",
+      "startDate": "2010",
+      "endDate": "2013"
+    }
+  ]
+}

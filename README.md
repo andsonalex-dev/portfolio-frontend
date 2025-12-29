@@ -1,36 +1,103 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Portfolio Frontend
 
-## Getting Started
+Portfolio profissional moderno desenvolvido com Next.js, React, TypeScript e Tailwind CSS.
 
-First, run the development server:
+## 🚀 Tecnologias Utilizadas
+
+- **Next.js 14+** - Framework React com App Router
+- **React 18+** - Biblioteca JavaScript para interfaces
+- **TypeScript** - Superset JavaScript com tipagem estática
+- **Tailwind CSS** - Framework CSS utilitário
+- **Framer Motion** - Biblioteca de animações
+- **React Hook Form** - Gerenciamento de formulários
+- **Lucide React** - Ícones modernos
+
+## 📋 Funcionalidades
+
+- ✅ **Navbar Responsiva** - Menu de navegação com smooth scroll e menu mobile
+- ✅ **Seção Hero** - Apresentação pessoal com links para redes sociais
+- ✅ **Portfólio de Projetos** - Showcase de projetos com descrições e tecnologias
+- ✅ **Sobre/Currículo** - Habilidades técnicas, experiência e formação acadêmica
+- ✅ **Formulário de Contato** - Formulário validado e preparado para integração com Laravel
+- ✅ **Footer** - Links rápidos e redes sociais
+- ✅ **Design Responsivo** - Funciona perfeitamente em todos os dispositivos
+- ✅ **Animações Suaves** - Transições e animações com Framer Motion
+
+## 🔧 Instalação e Configuração
+
+### Pré-requisitos
+
+- Node.js 18+ instalado
+- npm ou yarn
+
+### Instalação
 
 ```bash
+# Clone o repositório
+git clone https://github.com/seu-usuario/portfolio_frontend.git
+
+# Entre no diretório
+cd portfolio_frontend
+
+# Instale as dependências
+npm install
+
+# Execute o servidor de desenvolvimento
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Abra [http://localhost:3000](http://localhost:3000) no seu navegador.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 📝 Scripts Disponíveis
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run dev      # Inicia o servidor de desenvolvimento
+npm run build    # Cria a build de produção
+npm run start    # Inicia o servidor de produção
+npm run lint     # Executa o ESLint
+```
 
-## Learn More
+## 📦 Build e Deploy
 
-To learn more about Next.js, take a look at the following resources:
+### Build Local
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```bash
+npm run build
+npm run start
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 📁 Estrutura do Projeto
 
-## Deploy on Vercel
+```
+portfolio_frontend/
+├── public/              # Arquivos estáticos
+│   ├── curriculo.pdf   # Seu currículo
+├── src/
+│   ├── app/
+│   │   ├── layout.tsx  # Layout principal
+│   │   ├── page.tsx    # Página inicial
+│   │   └── globals.css # Estilos globais
+│   └── components/
+│       ├── Navbar.tsx  # Navegação
+│       ├── Hero.tsx    # Seção hero
+│       ├── Projects.tsx # Portfólio
+│       ├── About.tsx   # Sobre/Currículo
+│       ├── Contact.tsx # Formulário
+│       └── Footer.tsx  # Rodapé
+├── package.json
+├── tsconfig.json
+├── tailwind.config.ts
+└── README.md
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 📄 Licença
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Este projeto está sob a licença MIT. Sinta-se livre para usar como base para seu próprio portfolio!
+
+## 🤝 Contribuições
+
+Sugestões e melhorias são bem-vindas! Sinta-se à vontade para abrir issues ou pull requests.
+
+---
+
+Desenvolvido com ❤️ usando Next.js e React
